@@ -1,0 +1,6 @@
+# greensutil: SE2Core\ is vendored from the prototype-engineers skill and must not be edited (a core
+# update overwrites it). Compat.CoreVersion is public (compat-check.ps1 reads it by reflection) but has no
+# /// comment, so silence the missing-doc warning for the vendored folder only. greensutil's own files
+# still get CS1591 when a public member lacks a /// comment.
+[SE2Core/**.cs]
+dotnet_diagnostic.CS1591.severity = none
