@@ -16,7 +16,7 @@
     <!-- greensutil's API version. Only ever ADD to the public API: never rename, change or remove
          a public member, so a newer GreensUtil.dll never breaks a plugin built against an older one.
          Bump the minor number when adding, the build number for fixes. -->
-    <Version>1.2.0</Version>
+    <Version>1.3.0</Version>
     <!-- Copies NuGet dependencies (0Harmony.dll) into bin so they deploy next to the plugin. -->
     <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
     <!-- Game2.Client defines its own AsyncVoidMethodBuilder; harmless, and a reminder to avoid async void. -->
